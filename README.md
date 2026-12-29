@@ -33,12 +33,12 @@ vat install nuke-gizmos
    tags = ["nuke", "comp", "python"]
    ```
 
-3. Set your name once: `vat config set user "Your Name <your-github-user>"`, or in Burnin under
-   **Packages → Settings**.
+3. Set your GitHub user name once: in Burnin under **Packages → Settings**, or with
+   `vat config set user your-github-user`.
 4. Commit and push everything.
 5. In Burnin press **Publish… → Marketplace**, or run `vat publish --marketplace`. It checks the
    package and gives you a GitHub page with the file filled in.
-6. On that page press **Propose changes**, then **Create pull request**.
+6. Signed in to GitHub with that same account, press **Propose changes**, then **Create pull request**.
 
 The package appears in the Marketplace once the pull request is merged.
 
@@ -48,7 +48,8 @@ For a new version, raise `version` in `Vat.toml` and publish again.
 
 - Don't write or edit the files here by hand. `vat` creates them.
 - A published version never changes. Publish a new version to fix something.
-- A name belongs to whoever published it first.
+- A name belongs to the GitHub account that published it first. A check refuses pull requests from
+  any other account.
 - Packages can't contain symbolic links, git submodules or Git LFS files.
 - Only publish what you are allowed to share. No commercial software, licenses or passwords.
 
