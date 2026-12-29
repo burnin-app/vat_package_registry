@@ -1,0 +1,25 @@
+format = 1
+name = "VatTestPackage"
+version = "0.1.1"
+description = "Test publish with user name check"
+tags = [
+    "nuke",
+    "houdini",
+    "maya",
+]
+authors = ["birdpersonxo"]
+license = "MIT"
+readme = "README.md"
+notes = "python test"
+commands = ["python"]
+published_unix = 1798561412
+yanked = false
+checksum = "sha256:0b4e02a7908dee00632061abd477aab97a41cc02cc1ba0f84efef8d282613dd4"
+
+[source]
+url = "https://github.com/birdpersonxo/VatTestPackage.git"
+commit = "2533535c0f6e42f30d7426f0313695599efe6c06"
+
+[published_by]
+name = "birdpersonxo"
+id = "174166390"
