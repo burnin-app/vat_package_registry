@@ -1,0 +1,12 @@
+format = 1
+name = "VatTestPackage"
+version = "0.1.0"
+readme = "README.md"
+notes = "First test publish"
+published_unix = 1798558929
+yanked = false
+checksum = "sha256:f3ba5af500e88ba3b94133314f4b69f1724167767340afe5e34c751be729f1f6"
+
+[source]
+url = "https://github.com/birdpersonxo/VatTestPackage.git"
+commit = "b06186c4ee11ca46fae6595dc9f09fe8a5071240"
