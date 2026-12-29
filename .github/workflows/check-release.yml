@@ -1,0 +1,29 @@
+name: Check release
+
+# pull_request_target runs the version of this file and of the script that is on main, so a pull
+# request can't change its own check. Nothing from the pull request is ever run: the script only
+# reads its files as text.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  publisher:
+    name: publisher
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.ref }}
+          persist-credentials: false
+      - run: python3 .github/scripts/check_release.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          AUTHOR_ID: ${{ github.event.pull_request.user.id }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
